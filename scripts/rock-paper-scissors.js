@@ -24,30 +24,30 @@ const getComputerChoice = () => {
 
 const playRound = (humanChoice, computerChoice) => {
     if (humanChoice === computerChoice) {
-        console.log("Round: It's a tie!");
+        console.log("Round: It's a tie!", `Human: ${humanChoice}, Computer: ${computerChoice}`);
         incrementScore("both");
     } else if (humanChoice === "ROCK") {
         if (computerChoice === "SCISSORS") {
-            console.log("Round: Human wins!");
+            console.log("Round: Human wins!", `Human: ${humanChoice}, Computer: ${computerChoice}`);
             incrementScore("human");
         } else {
-            console.log("Round: Computer wins!");
+            console.log("Round: Computer wins!", `Human: ${humanChoice}, Computer: ${computerChoice}`);
             incrementScore("computer");
         }
     } else if (humanChoice === "PAPER") {
         if (computerChoice === "ROCK") {
-            console.log("Round: Human wins!");
+            console.log("Round: Human wins!", `Human: ${humanChoice}, Computer: ${computerChoice}`);
             incrementScore("human");
         } else {
-            console.log("Round: Computer wins!");
+            console.log("Round: Computer wins!", `Human: ${humanChoice}, Computer: ${computerChoice}`);
             incrementScore("computer");
         }
     } else if (humanChoice === "SCISSORS") {
         if (computerChoice === "PAPER") {
-            console.log("Round: Human wins!");
+            console.log("Round: Human wins!", `Human: ${humanChoice}, Computer: ${computerChoice}`);
             incrementScore("human");
         } else {
-            console.log("Round: Computer wins!");
+            console.log("Round: Computer wins!", `Human: ${humanChoice}, Computer: ${computerChoice}`);
             incrementScore("computer");
         }
     }
