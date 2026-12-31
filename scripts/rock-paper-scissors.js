@@ -75,3 +75,10 @@ const calculateResults = () => {
         console.log("Final: Computer wins!", `Human: ${humanScore}, Computer: ${computerScore}`);
     }
 }
+
+playGame();
+playGame();
+playGame();
+playGame();
+playGame();
+calculateResults();
