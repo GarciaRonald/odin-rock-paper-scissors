@@ -1,6 +1,12 @@
 let humanScore = 0;
 let computerScore = 0;
 
+const playGame = () => {
+    const humanChoice = getHumanChoice();
+    const computerChoice = getComputerChoice();
+    playRound(humanChoice, computerChoice);
+}
+
 const getHumanChoice = () => {
     return prompt("Choose rock, paper, or scissors:").toUpperCase();
 }
