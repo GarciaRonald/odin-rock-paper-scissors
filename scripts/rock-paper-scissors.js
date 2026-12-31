@@ -16,6 +16,19 @@ const getComputerChoice = () => {
     }
 }
 
+const incrementScore = (player) => {
+    if (player === "human") {
+        humanScore++;
+    } else if (player === "computer") {
+        computerScore++;
+    } else {
+        if (player === "both") {
+            humanScore++;
+            computerScore++;
+        }
+    }
+}
+
 const calculateResults = () => {
     if (humanScore === computerScore) {
         console.log("Final: It's a tie!", `Human: ${humanScore}, Computer: ${computerScore}`);
