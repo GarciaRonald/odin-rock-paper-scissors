@@ -16,7 +16,38 @@ const getComputerChoice = () => {
     }
 }
 
-const incrementScore = (player) => {
+const playRound = (humanChoice, computerChoice) => {
+    if (humanChoice === computerChoice) {
+        console.log("Round: It's a tie!");
+        incrementScore("both");
+    } else if (humanChoice === "ROCK") {
+        if (computerChoice === "SCISSORS") {
+            console.log("Round: Human wins!");
+            incrementScore("human");
+        } else {
+            console.log("Round: Computer wins!");
+            incrementScore("computer");
+        }
+    } else if (humanChoice === "PAPER") {
+        if (computerChoice === "ROCK") {
+            console.log("Round: Human wins!");
+            incrementScore("human");
+        } else {
+            console.log("Round: Computer wins!");
+            incrementScore("computer");
+        }
+    } else if (humanChoice === "SCISSORS") {
+        if (computerChoice === "PAPER") {
+            console.log("Round: Human wins!");
+            incrementScore("human");
+        } else {
+            console.log("Round: Computer wins!");
+            incrementScore("computer");
+        }
+    }
+}
+
+const incrementScore = player => {
     if (player === "human") {
         humanScore++;
     } else if (player === "computer") {
